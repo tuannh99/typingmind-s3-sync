@@ -1,0 +1,14 @@
+{
+  "name": "typingmind-s3-sync",
+  "version": "1.0.0",
+  "description": "Sync TypingMind chats to S3-compatible storage",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --minify --format=iife --outfile=dist/cloudsync.js"
+  },
+  "dependencies": {
+    "wrangler": "^4.51.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
